@@ -1,6 +1,6 @@
 Podstawowe informacje:
 
-**Konwerter audio ** - służy do konwertowania plików audio pomiędzy różnymi formatami i wydobywania ścieżek dźwiękowych z plików wideo.
+**Konwerter audio** - służy do konwertowania plików audio pomiędzy różnymi formatami i wydobywania ścieżek dźwiękowych z plików wideo.
 
 **Najpopularniejsze formaty wideo** - (AVI, MPEG, WMV, MOV, MP4, RM, RMVB, ASF, FLV) 
 **Najpopularniejsze formaty audio** - (MP3, M4A, WMA, WAV, FLAC, OGG, AU, MP2 i AC3)
