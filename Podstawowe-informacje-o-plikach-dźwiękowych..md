@@ -1,4 +1,4 @@
-Podstawowe informacje:
+**Podstawowe informacje:**
 
 **Konwerter audio** - służy do konwertowania plików audio pomiędzy różnymi formatami i wydobywania ścieżek dźwiękowych z plików wideo.
 
